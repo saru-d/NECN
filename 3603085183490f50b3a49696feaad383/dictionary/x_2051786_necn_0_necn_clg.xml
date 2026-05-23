@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="e093889183490f50b3a49696feaad33e" label="NECN CLG" max_length="40" name="x_2051786_necn_0_necn_clg" type="collection">
+        <element label="Roll No" max_length="40" name="roll_no" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Name" max_length="40" name="name" type="string"/>
+    </element>
+</database>
